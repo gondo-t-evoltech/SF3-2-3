@@ -14,7 +14,16 @@ public class DiSample1Application {
 	public static void main(String[] args) {
 		SpringApplication.run(DiSample1Application.class, args);
 	}
+	
 	/** 注入される箇所（インターフェース） */
 	@Autowired
 	private Greet g;
+	
+	/**
+	 * 実行
+	 */
+	private void execute() {
+		String msg = g.greeting();
+		System.out.println(msg);
+	}
 }
