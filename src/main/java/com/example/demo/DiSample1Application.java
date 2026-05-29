@@ -1,7 +1,10 @@
 package com.example.demo;
 
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+import com.example.demo.used.Greet;
 
 /**
  * SpringBoot起動クラス
@@ -11,5 +14,7 @@ public class DiSample1Application {
 	public static void main(String[] args) {
 		SpringApplication.run(DiSample1Application.class, args);
 	}
-
+	/** 注入される箇所（インターフェース） */
+	@Autowired
+	private Greet g;
 }
