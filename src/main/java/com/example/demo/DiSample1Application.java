@@ -13,6 +13,7 @@ import com.example.demo.used.Greet;
 public class DiSample1Application {
 	public static void main(String[] args) {
 		SpringApplication.run(DiSample1Application.class, args);
+		.getBean(DiSample1Application.class).execute();
 	}
 	
 	/** 注入される箇所（インターフェース） */
